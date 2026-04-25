@@ -1,0 +1,30 @@
+=== Operation File Log ===
+
+Insert 10:
+Level 0: [10] 
+Number of splits: 0
+
+Insert 20:
+Level 0: [10 20] 
+Number of splits: 0
+
+Insert 5:
+Level 0: [5 10 20] 
+Number of splits: 0
+
+Insert 6:
+Level 0: [10] 
+Level 1: [5 6] [20] 
+Number of splits: 1
+
+Insert 12:
+Level 0: [10] 
+Level 1: [5 6] [12 20] 
+Number of splits: 1
+
+Insert 99:
+Level 0: [10] 
+Level 1: [5 6] [12 20 99] 
+Number of splits: 1
+
+Total splits = 1

@@ -1,0 +1,10 @@
+I 10
+I 20
+I 5
+D 10
+S 20
+I 6
+I 12
+SAVE
+I 99
+RESTORE
